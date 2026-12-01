@@ -16,7 +16,10 @@ Target demo machine: Windows 10/11 laptop, Intel Core i7 (any gen; 12th gen+ hyb
 
 `run_all.bat` runs phases 1–5 back to back (~45–60 min). `pilot_results_mac/` holds results from the Mac pilot run as a fallback.
 
-## Windows quick start
+## ▶ One-click demo (Windows)
+Double-click **`START_DEMO.bat`**. First run: installs everything, asks Quick (~8 min) or Full (~50 min) pipeline, then opens the dashboard in your browser. Later runs: opens the dashboard straight away (press **R** within 6 s to retrain). Mac/Linux: `./start_demo.sh`.
+
+## Windows quick start (manual)
 1. Install Python 3.11 or 3.12 (python.org, tick **Add to PATH**) and an up-to-date NVIDIA driver.
 2. Copy the `CoreSense` folder to the laptop (without `.venv`).
 3. Double-click `setup_windows.bat` — check it prints `CUDA available: True`.

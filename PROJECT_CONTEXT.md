@@ -48,6 +48,8 @@ Use AI to **read CPU telemetry logs → learn normal behaviour → detect anomal
 ```
 CoreSense/
 ├── PROJECT_CONTEXT.md          ← this file
+├── START_DEMO.bat              ★ one-click: setup → (train) → dashboard
+├── start_demo.sh               same for macOS/Linux
 ├── README.md                   short quick-start
 ├── requirements.txt            pip deps (torch installed separately with CUDA)
 ├── setup_windows.bat           Phase 0: venv + torch-CUDA + deps + hw profile
@@ -82,6 +84,17 @@ CoreSense/
 ---
 
 ## 4. Windows setup & run (step by step)
+
+### ▶ Easiest: one-click launcher
+1. Install Python 3.11/3.12 (tick "Add to PATH") and update the NVIDIA driver.
+2. Unzip to `C:\CoreSense` and double-click **`START_DEMO.bat`**.
+   - **First run:** installs packages (5–10 min) → asks **[1] Quick (~8 min)** or **[2] Full (~50 min)** pipeline → opens the dashboard at http://127.0.0.1:8501.
+   - **Every later run:** goes straight to the dashboard (press **R** within 6 s to retrain).
+3. Keep the black launcher window open during the demo; press Ctrl+C in it to stop.
+
+Do the **Full** pipeline the day before the demo. On demo day just double-click `START_DEMO.bat`.
+
+The manual steps below do the same thing phase by phase.
 
 ### 4.1 One-time setup
 1. Install **Python 3.11 or 3.12** from python.org and tick **"Add python.exe to PATH"**. (Avoid 3.13; some wheels may lag.)
@@ -274,8 +287,8 @@ Per type: process_burst ≈ 100 %, cache_thrash 70–88 %, memory_leak ≈ 0–8
 ---
 
 ## 12. Remaining to-do on the laptop
-- [ ] `setup_windows.bat` → confirm `CUDA available: True`
-- [ ] Quick smoke test (Section 4.2), then `run_all.bat`
+- [ ] Double-click `START_DEMO.bat` → choose [1] Quick to test → confirm the dashboard opens
+- [ ] Re-run `START_DEMO.bat`, press R → [2] Full (day before demo)
 - [ ] Check `paper.md` numbers; add name / roll no. / guide; export to PDF (VS Code "Markdown PDF" extension, or paste into Word/Google Docs)
 - [ ] Rehearse the demo (Section 9); keep the laptop plugged in
 - [ ] Optional: PPT slides, multiple RL seeds, a longer dataset
