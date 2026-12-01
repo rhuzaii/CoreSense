@@ -1,0 +1,10 @@
+psutil>=5.9
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+scikit-learn>=1.4
+gymnasium>=0.29
+stable-baselines3>=2.3
+streamlit>=1.35
+plotly>=5.20
+nvidia-ml-py>=12.0

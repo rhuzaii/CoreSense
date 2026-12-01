@@ -1,0 +1,135 @@
+[
+ {
+  "kind": "cpu",
+  "intensity": 0.57,
+  "anomaly": null
+ },
+ {
+  "kind": "cpu",
+  "intensity": 0.68,
+  "anomaly": null
+ },
+ {
+  "kind": "io",
+  "intensity": 0.64,
+  "anomaly": null
+ },
+ {
+  "kind": "cpu",
+  "intensity": 0.32,
+  "anomaly": null
+ },
+ {
+  "kind": "io",
+  "intensity": 0.41,
+  "anomaly": null
+ },
+ {
+  "kind": "idle",
+  "intensity": 0.0,
+  "anomaly": null
+ },
+ {
+  "kind": "idle",
+  "intensity": 0.0,
+  "anomaly": null
+ },
+ {
+  "kind": "io",
+  "intensity": 0.36,
+  "anomaly": null
+ },
+ {
+  "kind": "memory",
+  "intensity": 0.47,
+  "anomaly": null
+ },
+ {
+  "kind": "memory",
+  "intensity": 0.77,
+  "anomaly": {
+   "kind": "memory_leak",
+   "start": 3,
+   "dur": 7
+  }
+ },
+ {
+  "kind": "cpu",
+  "intensity": 0.48,
+  "anomaly": {
+   "kind": "memory_leak",
+   "start": 2,
+   "dur": 9
+  }
+ },
+ {
+  "kind": "io",
+  "intensity": 0.75,
+  "anomaly": {
+   "kind": "cache_thrash",
+   "start": 2,
+   "dur": 11
+  }
+ },
+ {
+  "kind": "idle",
+  "intensity": 0.0,
+  "anomaly": null
+ },
+ {
+  "kind": "cpu",
+  "intensity": 0.49,
+  "anomaly": {
+   "kind": "process_burst",
+   "start": 7,
+   "dur": 12
+  }
+ },
+ {
+  "kind": "memory",
+  "intensity": 0.25,
+  "anomaly": null
+ },
+ {
+  "kind": "io",
+  "intensity": 0.48,
+  "anomaly": null
+ },
+ {
+  "kind": "idle",
+  "intensity": 0.0,
+  "anomaly": null
+ },
+ {
+  "kind": "cpu",
+  "intensity": 0.8,
+  "anomaly": {
+   "kind": "process_burst",
+   "start": 9,
+   "dur": 10
+  }
+ },
+ {
+  "kind": "cpu",
+  "intensity": 0.57,
+  "anomaly": null
+ },
+ {
+  "kind": "io",
+  "intensity": 0.59,
+  "anomaly": {
+   "kind": "memory_leak",
+   "start": 4,
+   "dur": 10
+  }
+ },
+ {
+  "kind": "idle",
+  "intensity": 0.0,
+  "anomaly": {
+   "kind": "cache_thrash",
+   "start": 7,
+   "dur": 11
+  }
+ }
+]

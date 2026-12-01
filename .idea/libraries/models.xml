@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="models">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/models/ppo_noai.zip!/" />
+      <root url="jar://$PROJECT_DIR$/models/ppo_full.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,140 @@
+{
+  "0.5": {
+    "Round-Robin": {
+      "tasks": 300.0,
+      "avg_turnaround_s": 3.54,
+      "p95_turnaround_s": 12.997,
+      "avg_wait_s": 1.981,
+      "avg_slowdown": 8.629,
+      "makespan_s": 75.565,
+      "energy_j": 3971.215,
+      "load_imbalance": 0.134,
+      "placed_on_hot_cpu_pct": 9.884
+    },
+    "Least-Loaded": {
+      "tasks": 300.0,
+      "avg_turnaround_s": 2.052,
+      "p95_turnaround_s": 6.855,
+      "avg_wait_s": 0.519,
+      "avg_slowdown": 3.939,
+      "makespan_s": 70.73,
+      "energy_j": 3843.405,
+      "load_imbalance": 0.229,
+      "placed_on_hot_cpu_pct": 7.501
+    },
+    "CFS-like": {
+      "tasks": 300.0,
+      "avg_turnaround_s": 1.937,
+      "p95_turnaround_s": 6.866,
+      "avg_wait_s": 0.572,
+      "avg_slowdown": 3.954,
+      "makespan_s": 69.89,
+      "energy_j": 3816.855,
+      "load_imbalance": 0.142,
+      "placed_on_hot_cpu_pct": 6.667
+    },
+    "Contention-Aware": {
+      "tasks": 300.0,
+      "avg_turnaround_s": 1.866,
+      "p95_turnaround_s": 6.251,
+      "avg_wait_s": 0.559,
+      "avg_slowdown": 3.697,
+      "makespan_s": 69.54,
+      "energy_j": 3802.925,
+      "load_imbalance": 0.181,
+      "placed_on_hot_cpu_pct": 6.132
+    }
+  },
+  "0.75": {
+    "Round-Robin": {
+      "tasks": 300.0,
+      "avg_turnaround_s": 5.344,
+      "p95_turnaround_s": 16.585,
+      "avg_wait_s": 3.812,
+      "avg_slowdown": 14.207,
+      "makespan_s": 64.2,
+      "energy_j": 3662.16,
+      "load_imbalance": 0.16,
+      "placed_on_hot_cpu_pct": 10.4
+    },
+    "Least-Loaded": {
+      "tasks": 300.0,
+      "avg_turnaround_s": 3.003,
+      "p95_turnaround_s": 8.178,
+      "avg_wait_s": 1.482,
+      "avg_slowdown": 7.001,
+      "makespan_s": 54.285,
+      "energy_j": 3393.44,
+      "load_imbalance": 0.144,
+      "placed_on_hot_cpu_pct": 9.066
+    },
+    "CFS-like": {
+      "tasks": 300.0,
+      "avg_turnaround_s": 3.055,
+      "p95_turnaround_s": 9.2,
+      "avg_wait_s": 1.616,
+      "avg_slowdown": 7.292,
+      "makespan_s": 54.65,
+      "energy_j": 3416.8,
+      "load_imbalance": 0.119,
+      "placed_on_hot_cpu_pct": 7.849
+    },
+    "Contention-Aware": {
+      "tasks": 300.0,
+      "avg_turnaround_s": 2.9,
+      "p95_turnaround_s": 7.864,
+      "avg_wait_s": 1.501,
+      "avg_slowdown": 6.644,
+      "makespan_s": 53.33,
+      "energy_j": 3378.765,
+      "load_imbalance": 0.165,
+      "placed_on_hot_cpu_pct": 6.966
+    }
+  },
+  "0.9": {
+    "Round-Robin": {
+      "tasks": 300.0,
+      "avg_turnaround_s": 6.267,
+      "p95_turnaround_s": 19.051,
+      "avg_wait_s": 4.761,
+      "avg_slowdown": 17.161,
+      "makespan_s": 61.535,
+      "energy_j": 3561.08,
+      "load_imbalance": 0.167,
+      "placed_on_hot_cpu_pct": 9.617
+    },
+    "Least-Loaded": {
+      "tasks": 300.0,
+      "avg_turnaround_s": 3.671,
+      "p95_turnaround_s": 9.201,
+      "avg_wait_s": 2.18,
+      "avg_slowdown": 9.213,
+      "makespan_s": 48.32,
+      "energy_j": 3191.78,
+      "load_imbalance": 0.108,
+      "placed_on_hot_cpu_pct": 8.116
+    },
+    "CFS-like": {
+      "tasks": 300.0,
+      "avg_turnaround_s": 3.769,
+      "p95_turnaround_s": 10.717,
+      "avg_wait_s": 2.325,
+      "avg_slowdown": 9.598,
+      "makespan_s": 50.175,
+      "energy_j": 3239.97,
+      "load_imbalance": 0.1,
+      "placed_on_hot_cpu_pct": 7.1
+    },
+    "Contention-Aware": {
+      "tasks": 300.0,
+      "avg_turnaround_s": 3.628,
+      "p95_turnaround_s": 8.848,
+      "avg_wait_s": 2.219,
+      "avg_slowdown": 9.022,
+      "makespan_s": 47.89,
+      "energy_j": 3163.815,
+      "load_imbalance": 0.137,
+      "placed_on_hot_cpu_pct": 6.167
+    }
+  }
+}

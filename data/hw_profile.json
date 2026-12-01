@@ -1,0 +1,16 @@
+{
+  "os": "Darwin 25.6.0",
+  "cpu_name": "Apple M3 Pro",
+  "physical_cores": 12,
+  "logical_cores": 12,
+  "p_cores": 12,
+  "e_cores": 0,
+  "hyperthreading": false,
+  "max_freq_mhz": 4056,
+  "ram_gb": 36.0,
+  "gpu": {
+    "available": false,
+    "reason": "NVMLError_LibraryNotFound",
+    "torch_cuda": false
+  }
+}

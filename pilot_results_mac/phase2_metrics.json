@@ -1,0 +1,78 @@
+{
+  "forecast": {
+    "LSTM": {
+      "rmse_pct": 14.707,
+      "mae_pct": 9.828
+    },
+    "Persistence": {
+      "rmse_pct": 14.088,
+      "mae_pct": 8.612
+    },
+    "MovingAvg(3s)": {
+      "rmse_pct": 16.064,
+      "mae_pct": 8.604
+    }
+  },
+  "anomaly": [
+    {
+      "model": "LSTM-AE (ours)",
+      "precision": 0.5488,
+      "recall": 0.7225,
+      "f1": 0.6238,
+      "roc_auc": 0.8345,
+      "events": 4,
+      "event_recall": 1.0,
+      "mean_delay_s": 1.449
+    },
+    {
+      "model": "IsolationForest",
+      "precision": 0.7535,
+      "recall": 0.6239,
+      "f1": 0.6826,
+      "roc_auc": 0.8345,
+      "events": 4,
+      "event_recall": 0.75,
+      "mean_delay_s": 0.168
+    },
+    {
+      "model": "Rule (CPU/MEM>90%)",
+      "precision": 0.9489,
+      "recall": 0.5115,
+      "f1": 0.6647,
+      "roc_auc": 0.907,
+      "events": 4,
+      "event_recall": 0.75,
+      "mean_delay_s": 1.0337
+    }
+  ],
+  "per_type": {
+    "cache_thrash": 0.811,
+    "memory_leak": 0.039,
+    "process_burst": 0.995,
+    "false_positive_rate(normal)": 0.2072
+  },
+  "threshold": 0.9268678082750864,
+  "n_samples": 4214,
+  "features": [
+    "cpu_total",
+    "core_0",
+    "core_1",
+    "core_2",
+    "core_3",
+    "core_4",
+    "core_5",
+    "core_6",
+    "core_7",
+    "core_8",
+    "core_9",
+    "core_10",
+    "core_11",
+    "ctx_switches_ps",
+    "interrupts_ps",
+    "mem_percent",
+    "disk_read_mbps",
+    "disk_write_mbps",
+    "mem_growth_mbps",
+    "proc_spawn_ps"
+  ]
+}
